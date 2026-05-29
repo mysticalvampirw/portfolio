@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Portfólio</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div>Meu Portfólio</div>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="info.html">Informações</a>
+        <a href="formacao.html">Formação</a>
+        <a href="exp.html">Experiências</a>
+        <a href="vba.html">VBA</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="login.html">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <section class="auth-section">
+      <div class="auth-card">
+        <span class="page-tag">Área restrita</span>
+        <h1>Entrar no painel</h1>
+        <p>Apenas o seu e-mail autorizado poderá acessar a área administrativa.</p>
+
+        <form id="login-form" class="auth-form">
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="seuemail@gmail.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Senha</label>
+            <input type="password" id="password" placeholder="Digite sua senha" required>
+          </div>
+
+          <button type="submit" class="primary-btn">Entrar</button>
+          <p id="login-message" class="form-message"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>   Email: nunessilveiravitoria@gmail.com |
+      Telefone: (19) 98369-6885</p>
+  </footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="../js/firebase-config.js"></script>
+<script src="../js/auth.js"></script>
+</body>
+</html>

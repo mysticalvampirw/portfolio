@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div>Meu Portfólio</div>
+      <div>
+          <a href="index.html">Home</a>
+        <a href="info.html">Informações</a>
+        <a href="formacao.html">Formação</a>
+        <a href="exp.html">Experiências</a>
+        <a href="vba.html">VBA</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="login.html">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-content">
+  <section class="page-hero">
+    <span class="page-tag">Projetos</span>
+    <h1>Meus projetos em destaque</h1>
+    <p>
+      Trabalhos em design, automação, VBA e desenvolvimento.
+    </p>
+  </section>
+
+  <section class="filter-section">
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="design">Smart Pulse</button>
+      <button class="filter-btn" data-filter="vba">Portfolio</button>
+      <button class="filter-btn" data-filter="web">Almoxarifado</button>
+      <button class="filter-btn" data-filter="automacao">Design</button>
+    </div>
+
+    <div class="grid projects-grid">
+
+      <!-- SMARTPULSE -->
+      <article class="card project-card" data-category="design">
+        <div class="project-image gradient-1">
+          <img src="../assets/smartpulse1.png" alt="Smart Pulse">
+        </div>
+
+        <div class="project-overlay">
+          <span class="project-category">Smart Pulse</span>
+          <h3>Aplicativo em Dart</h3>
+          <p>
+            O SmartPulse foi o meu primeiro projeto, desenvolvido utilizando
+            Dart, banco de dados, integração com aplicativos, Arduino e
+            desenvolvimento web. Fui responsável pela programação, estrutura
+            do banco de dados, criação do site e conceito visual do projeto.
+          </p>
+        </div>
+      </article>
+
+      <!-- PORTFOLIO -->
+      <article class="card project-card" data-category="vba">
+        <div class="project-image gradient-2">
+        </div>
+
+        <div class="project-overlay">
+          <span class="project-category">Portfólio</span>
+          <h3>Site Pessoal</h3>
+          <p>
+            Desenvolvimento de um portfólio moderno, responsivo e interativo
+            para apresentar minhas experiências, formação, habilidades,
+            projetos e conhecimentos em tecnologia.
+          </p>
+        </div>
+      </article>
+
+      <!-- ALMOXARIFADO -->
+      <article class="card project-card" data-category="web">
+        <div class="project-image gradient-3">
+          <img src="../assets/almoxarifado.png" alt="Almoxarifado">
+        </div>
+
+        <div class="project-overlay">
+          <span class="project-category">Web</span>
+          <h3>Controle de Almoxarifado</h3>
+          <p>
+            Sistema desenvolvido para auxiliar o controle de materiais,
+            entradas e saídas de estoque, proporcionando mais organização,
+            rastreabilidade e redução de erros operacionais.
+          </p>
+        </div>
+      </article>
+
+      <!-- DESIGN -->
+      <article class="card project-card" data-category="automacao">
+        <div class="project-image gradient-4">
+          <img src="../assets/desing figma1.png" alt="Design">
+        </div>
+
+        <div class="project-overlay">
+          <span class="project-category">Design</span>
+          <h3>Interface no Figma</h3>
+          <p>
+            Desenvolvimento de interfaces modernas com foco em usabilidade,
+            experiência do usuário, organização visual e identidade gráfica.
+          </p>
+        </div>
+      </article>
+
+      <!-- EBNTEC -->
+      <article class="card project-card" data-category="design">
+        <div class="project-image gradient-5">
+          <img src="../assets/smartpulse2.png" alt="EBNTEC">
+        </div>
+
+        <div class="project-overlay">
+          <span class="project-category">Smart Pulse</span>
+          <h3>BENTOTEC</h3>
+          <p>
+            Projeto apresentado na feira técnica BENTOTEC da ETEC Bento Quirino,
+            onde o SmartPulse ficou entre os 10 melhores projetos da área de
+            tecnologia, destacando-se pelo impacto social e inovação.
+          </p>
+        </div>
+      </article>
+
+
+  </section>
+</main>
+
+  <footer class="site-footer">
+    <p>Email: seuemail@email.com | LinkedIn: seu-linkedin | Telefone: (00) 00000-0000</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

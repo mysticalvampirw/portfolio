@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informações | Portfólio</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div>Meu Portfólio</div>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="info.html">Informações</a>
+        <a href="formacao.html">Formação</a>
+        <a href="exp.html">Experiências</a>
+        <a href="vba.html">VBA</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="login.html">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <section class="profile-section">
+
+      <div class="profile-photo-wrap">
+        <img
+          id="profile-photo"
+          class="profile-photo"
+          src="../assets/eu.jpeg"
+          alt="Foto de perfil">
+      </div>
+
+      <div class="profile-text">
+        <span class="page-tag">Informações pessoais</span>
+
+        <h1 id="profile-name">Seu Nome</h1>
+
+        <h2 id="profile-role">
+          Sua área profissional
+        </h2>
+
+        <p id="profile-bio">
+          Sua descrição profissional aparecerá aqui.
+        </p>
+
+        <div class="profile-links">
+          <a id="profile-email" href="mailto:seuemail@email.com">
+            Email
+          </a>
+
+          <a
+            id="profile-linkedin"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer">
+            LinkedIn
+          </a>
+
+          <a id="profile-phone" href="tel:+5500000000000">
+            Telefone
+          </a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p id="footer-contact">
+      Email: nunessilveiravitoria@gmail.com |
+      Telefone: (19) 98369-6885
+    </p>
+  </footer>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+  <script src="../js/firebase-config.js"></script>
+  <script src="../js/content.js"></script>
+
+</body>
+</html>

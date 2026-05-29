@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | Portfólio</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <header>
+    <nav aria-label="Menu principal">
+      <div class="logo">Painel Admin</div>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="info.html">Informações</a>
+        <a href="formacao.html">Formação</a>
+        <a href="exp.html">Experiências</a>
+        <a href="vba.html">VBA</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="login.html">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <section class="admin-section">
+      <div class="admin-header-card">
+        <span class="page-tag">Painel administrativo</span>
+        <h1>Gerenciamento do portfólio</h1>
+        <p>Somente seu e-mail autorizado consegue acessar esta página.</p>
+
+        <div class="admin-actions">
+          <button id="logout-btn" type="button" class="secondary-btn">Sair</button>
+        </div>
+      </div>
+
+      <div class="admin-grid">
+        <div class="admin-box">
+          <h2>Status de acesso</h2>
+          <p id="admin-status">Verificando acesso...</p>
+        </div>
+
+        <div class="admin-box admin-box-full">
+          <h2>Editar perfil</h2>
+          <p>Atualize suas informações principais e a foto do perfil usando a URL da imagem.</p>
+
+          <form id="profile-form" class="admin-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="profile-name-input">Nome</label>
+                <input type="text" id="profile-name-input" placeholder="Seu nome completo" autocomplete="name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="profile-role-input">Cargo / Área</label>
+                <input type="text" id="profile-role-input" placeholder="Ex.: Desenvolvedor Front-end" required>
+              </div>
+
+              <div class="form-group">
+                <label for="profile-email-input">Email</label>
+                <input type="email" id="profile-email-input" placeholder="seuemail@email.com" autocomplete="email" required>
+              </div>
+
+              <div class="form-group">
+                <label for="profile-phone-input">Telefone</label>
+                <input type="tel" id="profile-phone-input" placeholder="(11) 99999-9999" autocomplete="tel" required>
+              </div>
+
+              <div class="form-group form-group-full">
+                <label for="profile-linkedin-input">LinkedIn</label>
+                <input type="url" id="profile-linkedin-input" placeholder="https://www.linkedin.com/in/vitoria-nunes-silveira-303b35224?utm_source=share_via&utm_content=profile&utm_medium=member_ios" required>
+              </div>
+
+              <div class="form-group form-group-full">
+                <label for="profile-photo-input">URL da foto</label>
+                <input type="url" id="profile-photo-input" placeholder="https://media.licdn.com/dms/image/v2/D4D03AQE-r8pwjic0cQ/profile-displayphoto-scale_200_200/B4DZ5ljmWzJcAg-/0/1779820292120?e=1781740800&v=beta&t=Y9aG8Qa6o6bdHJ9R6rGRR86Jd7b71ZJ7CNhioDp_74w">
+              </div>
+
+              <div class="form-group form-group-full">
+                <label for="profile-bio-input">Bio / Descrição</label>
+                <textarea id="profile-bio-input" rows="6" placeholder="Escreva sua apresentação profissional..." required></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="primary-btn">Salvar perfil</button>
+            <p id="profile-form-message" class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p id="footer-contact">Email: seuemail@email.com | LinkedIn: seu-linkedin | Telefone: (00) 00000-0000</p>
+  </footer>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="../js/firebase-config.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/admin-content.js"></script>
+</body>
+</html>
